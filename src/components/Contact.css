@@ -1,0 +1,215 @@
+:root {
+  --dark-background: #363636;
+  --card-background: #4a4a4a;
+  --accent-yellow: #fdd835;
+  --white-text: #ffffff;
+  --input-background: #5a5a5a;
+  --black-button: #0a0a0a;
+}
+
+.contact-section {
+  background-color: var(--dark-background);
+  color: var(--white-text);
+  padding: 80px 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--accent-yellow);
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.section-title-underline {
+  width: 80px;
+  height: 4px;
+  background-color: var(--accent-yellow);
+  margin-bottom: 60px;
+  border-radius: 2px;
+}
+
+.contact-content-wrapper {
+  display: flex;
+  gap: 40px;
+  max-width: 1200px;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.contact-form-side {
+  flex: 2;
+  min-width: 300px;
+  max-width: 600px;
+}
+
+.form-box {
+  background-color: var(--card-background);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  border: 2px solid var(--accent-yellow);
+}
+
+.form-heading {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--white-text);
+  margin-bottom: 20px;
+}
+
+.success-message {
+    background-color: #38761d;
+    color: var(--white-text);
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-input,
+.form-textarea {
+  background-color: var(--input-background);
+  color: var(--white-text);
+  padding: 15px;
+  border: 1px solid var(--card-background);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: var(--accent-yellow);
+  outline: none;
+  box-shadow: 0 0 8px rgba(253, 216, 53, 0.5);
+}
+
+.form-textarea {
+  resize: vertical;
+}
+
+.form-submit-button {
+  background-color: var(--black-button);
+  color: var(--accent-yellow);
+  border: 2px solid var(--accent-yellow);
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.form-submit-button:hover {
+  background-color: var(--accent-yellow);
+  color: var(--black-button);
+  box-shadow: 0 0 15px rgba(253, 216, 53, 0.6);
+}
+
+.contact-icons-side {
+  flex: 1;
+  min-width: 250px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: var(--card-background);
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  border: 2px solid var(--accent-yellow);
+  box-sizing: border-box;
+}
+
+.contact-social-heading {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--accent-yellow);
+  margin-bottom: 30px;
+}
+
+.social-links-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.contact-item-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  background-color: var(--input-background);
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, border 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.contact-item-card:hover {
+  background-color: #616161;
+  border-color: var(--accent-yellow);
+}
+
+.contact-icon-img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.contact-name {
+  font-size: 1.2rem;
+  color: var(--white-text);
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .contact-content-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .contact-form-side,
+  .contact-icons-side {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .form-box,
+  .contact-icons-side {
+      padding: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section-title {
+    font-size: 2.5rem;
+  }
+
+  .form-box {
+    padding: 25px;
+  }
+
+  .form-heading {
+    font-size: 1.6rem;
+  }
+}
